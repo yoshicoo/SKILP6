@@ -1,0 +1,21 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install --legacy-peer-deps",
+  "framework": "nextjs",
+  "regions": ["iad1"],
+  "functions": {
+    "app/api/upload/route.ts": {
+      "maxDuration": 60
+    },
+    "app/api/generate/cv/route.ts": {
+      "maxDuration": 60
+    },
+    "app/api/generate/advice/route.ts": {
+      "maxDuration": 60
+    },
+    "app/api/interview/question/route.ts": {
+      "maxDuration": 60
+    }
+  }
+}
